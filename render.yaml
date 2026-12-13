@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: arohi
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: ASSISTANT_SESSION
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: MONGO_URI
+        sync: false
+      - key: COOKIES
+        sync: false
+      - key: MONGO_DB
+        value: arohi
+      - key: ASSISTANT_NAME
+        value: Arohi
+      - key: KEEP_ALIVE
+        value: "true"
+      # Lets the previous instance disconnect before this one logs in the
+      # assistant; two logins at once get the session revoked.
+      - key: SESSION_START_DELAY_SECONDS
+        value: "90"
+      # The free plan has little memory and disk.
+      - key: CACHE_MAX_MB
+        value: "128"
