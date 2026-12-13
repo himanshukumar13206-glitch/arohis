@@ -253,7 +253,6 @@ func buildHomeScreen(userLink string) (string, telegram.InlineKeyboard) {
 			{Text: "🛟 " + toBoldUnicode("Support"), URL: supportURL},
 			{Text: "📢 " + toBoldUnicode("Updates"), URL: updatesURL},
 		},
-		{{Text: "⭐ " + toBoldUnicode("Open Source"), URL: githubURL}},
 	}
 	return caption, kb
 }
