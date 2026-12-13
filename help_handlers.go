@@ -40,7 +40,6 @@ func supportKeyboard() telegram.InlineKeyboard {
 			{Text: "💬 Community", URL: communityURL},
 			{Text: "🛟 Support", URL: supportURL},
 		},
-		{{Text: "⭐ Open Source", URL: githubURL}},
 	}
 }
 
